@@ -28,6 +28,9 @@
   --font-md: var(--fw-regular) var(--fs-md)/1.5 var(--ff-sans);
   --font-slg: var(--fw-sbold) var(--fs-md)/1.25 var(--ff-sans);
   --font-lg: var(--fw-sbold) var(--fs-lg)/1.25 var(--ff-sans);
+
+  /* VARIABLES - PADDING */
+  --px-lg: 1.5rem;
 }
 
 * {
@@ -35,4 +38,40 @@
 
   margin: 0;
   padding: 0;
+}
+
+body {
+  color: var(--text-primary);
+  font: var(--font-md);
+}
+
+h1 {
+  font: var(--font-lg);
+}
+
+legend {
+  font: var(--font-slg);
+}
+
+fieldset {
+  border: none;
+}
+
+label {
+  color: var(--text-secondary);
+  font: var(--font-sm);
+}
+
+input {
+  color: var(--text-primary);
+}
+
+input:placeholder {
+  color: var(--text-tertiary);
+}
+
+@media (width >= 870px) {
+  :root {
+    --px-lg: 4rem;
+  }
 }

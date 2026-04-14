@@ -1,0 +1,32 @@
+.container {
+  --max-width: 375px;
+
+  width: min(
+    var(--max-width),
+    100% - var(--px-lg) * 2
+  );
+
+  margin-inline: auto;
+}
+
+.even-columns {
+  display: grid;
+}
+
+.desktop-only {
+  display: none;
+}
+
+@media (width >= 870px) {
+  .container {
+    --max-width: 1280px;
+  }
+  
+  .desktop-only {
+    display: initial;
+  }
+
+  .even-columns {
+    grid-auto-flow: column;
+  }
+}
