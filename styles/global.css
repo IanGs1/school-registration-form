@@ -1,3 +1,35 @@
+:root {
+  /* VARIABLES - COLOR */
+  --bg-primary: #FFFFFF;
+  --bg-secondary: #FEE7D6;
+  --bg-disabled: #E7E5E4;
+
+  --text-primary: #292524;
+  --text-secondary: #57534E;
+  --text-tertiary: #8F8881;
+  --text-highlight: #E43A12;
+
+  --stroke-default: #D6D3D1;
+  --stroke-highlight: #F3541C;
+
+  --semantic-error: #DC2626;
+
+  /* VARIABLES - FONT */
+  --ff-sans: "Poppins", sans-serif;
+
+  --fs-sm:.875rem;
+  --fs-md: 1rem;
+  --fs-lg: 1.5rem;
+
+  --fw-regular: 400;
+  --fw-sbold: 600;
+
+  --font-sm: var(--fw-regular) var(--fs-sm)/1.4 var(--ff-sans);
+  --font-md: var(--fw-regular) var(--fs-md)/1.5 var(--ff-sans);
+  --font-slg: var(--fw-sbold) var(--fs-md)/1.25 var(--ff-sans);
+  --font-lg: var(--fw-sbold) var(--fs-lg)/1.25 var(--ff-sans);
+}
+
 * {
   box-sizing: border-box;
 
