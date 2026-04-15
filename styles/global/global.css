@@ -34,7 +34,7 @@
   /* VARIABLES - PADDING */
   --px-lg: 1.5rem;
 
-  --py-md: 1.5rem;
+  --py-lg: 1.5rem;
 }
 
 * {
@@ -51,6 +51,10 @@ body {
 
 h1 {
   font: var(--font-lg);
+}
+
+p {
+  color: var(--text-secondary);
 }
 
 legend {
@@ -78,6 +82,6 @@ input:placeholder {
   :root {
     --px-lg: 4rem;
 
-    --py-md: 4rem;
+    --py-lg: 4rem;
   }
 }

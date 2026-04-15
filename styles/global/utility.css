@@ -10,8 +10,10 @@
 }
 
 .even-columns {
-  display: flex;
-  flex-direction: column;
+  /* display: flex;
+  flex-direction: column; */
+
+  display: grid;
 }
 
 .desktop-only {
@@ -28,6 +30,8 @@
   }
 
   .even-columns {
-    flex-direction: row;
+    /* flex-direction: row; */
+
+    grid-auto-flow: column;
   }
 }

@@ -1,5 +1,11 @@
-@import url("global.css");
-@import url("utility.css");
+/* GENERAL */
+@import url("./global/global.css");
+@import url("./global/utility.css");
 
-@import url("page.css");
-@import url("header.css");
+/* COMPONENTS */
+@import url("./components/link-button.css");
+
+/* PAGE STRUCTURE */
+@import url("./structure/page.css");
+@import url("./structure/header.css");
+@import url("./structure/main.css");

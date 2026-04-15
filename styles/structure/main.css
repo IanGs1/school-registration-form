@@ -1,0 +1,18 @@
+main {
+  padding-block: var(--py-lg);
+
+  .main-header {
+    display: grid;
+    gap: 1.5rem;
+
+    h1 {
+      margin-bottom: .5rem;
+    }
+  }
+}
+
+@media (width >= 870px) {
+  main {
+    justify-items: right;
+  }
+}

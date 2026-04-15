@@ -1,5 +1,5 @@
 header {
-  padding-block: var(--py-md);
+  padding-block: var(--py-lg);
 
   background-color: var(--bg-secondary);
 
@@ -30,16 +30,12 @@ header {
       justify-items: start;
       gap: .5rem;
 
-      & h1 {
+      & h2 {
         font: var(--font-xl);
 
         & span {
           color: var(--text-highlight);
         }
-      }
-
-      & p {
-        color: var(--text-secondary);
       }
     }
   }
