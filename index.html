@@ -128,6 +128,96 @@
             </div>
           </div>
         </fieldset>
+
+        <fieldset>
+          <legend>Informações do responsável</legend>
+
+          <div class="input-wrapper">
+            <label for="responsable-name">Nome do responsável</label>
+            <input 
+            type="text"
+            id="responsable-name"
+            name="responsable-name"
+            title="Insira o nome do responsável aqui"
+            required
+            >
+
+            <div class="error">
+              <img src="./assets/icons/error-circle.svg" alt="">
+              O nome do responsável é necessário!
+            </div>
+          </div>
+
+          <div class="two-inputs-row">
+            <div class="input-wrapper">
+              <label for="house-street">Rua</label>
+              <input 
+              type="text"
+              id="house-street"
+              name="house-street"
+              title="Insira a rua da casa do responsável aqui"
+              value="Rua das Flores"
+              disabled
+              >
+
+              <div class="error">
+                <img src="./assets/icons/error-circle.svg" alt="">
+                A rua da casa do responsável é necessário!
+              </div>
+            </div>
+
+            <div class="input-wrapper">
+              <label for="house-number">Número</label>
+              <input 
+              type="number"
+              id="house-number"
+              name="house-number"
+              title="Insira o número da casa do responsável aqui"
+              required
+              >
+
+              <div class="error">
+                <img src="./assets/icons/error-circle.svg" alt="">
+                Insira o número da casa do responsável é necessário!
+              </div>
+            </div>
+          </div>
+
+          <div class="two-inputs-row">
+            <div class="input-wrapper">
+              <label for="house-city">Cidade</label>
+              <input 
+              type="text"
+              id="house-city"
+              name="house-city"
+              title="Insira o estado da casa do responsável aqui"
+              value="São Paulo"
+              disabled
+              >
+
+              <div class="error">
+                <img src="./assets/icons/error-circle.svg" alt="">
+                A cidade da casa do responsável é necessário!
+              </div>
+            </div>
+
+            <div class="input-wrapper">
+              <label for="house-state">Estado</label>
+              <input 
+              type="text"
+              id="house-state"
+              name="house-state"
+              title="Insira o estado da casa do responsável aqui"
+              required
+              >
+
+              <div class="error">
+                <img src="./assets/icons/error-circle.svg" alt="">
+                O estado da casa do responsável é necessário!
+              </div>
+            </div>
+          </div>
+        </fieldset>
       </form>
     </main>
   </div>

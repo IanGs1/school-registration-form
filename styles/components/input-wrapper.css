@@ -20,6 +20,7 @@
     }
 
     &:disabled {
+      color: var(--text-tertiary);
       background-color: var(--bg-disabled);
     }
 
@@ -36,7 +37,7 @@
       font: var(--font-sm);
     }
 
-    &:valid + .error {
+    &:valid + .error, &:not(&:required) + .error {
       display: none;
     }
 
@@ -61,6 +62,16 @@
       &::-webkit-calendar-picker-indicator {
         opacity: 0;
       }
+    }
+
+    &::-webkit-outer-spin-button,
+    &::-webkit-inner-spin-button {
+      -webkit-appearance: none;
+    }
+
+    &[type="number"] {
+      appearance: textfield;
+      -moz-appearance: textfield;
     }
   }
 
@@ -129,6 +140,23 @@
 
     & .instructions-container {
       border: 1px dashed var(--stroke-default);
+    }
+  }
+}
+
+.two-inputs-row {
+  display: grid;
+  gap: 1.25rem;
+}
+
+@media (width >= 870px) {
+  .two-inputs-row {
+    grid-auto-flow: column;
+    grid-template-columns: 1.5fr 1fr;
+    align-items: start;
+
+    & label {
+      text-wrap: nowrap;
     }
   }
 }
