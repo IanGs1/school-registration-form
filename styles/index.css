@@ -4,6 +4,7 @@
 
 /* COMPONENTS */
 @import url("./components/link-button.css");
+@import url("./components/input-wrapper.css");
 
 /* PAGE STRUCTURE */
 @import url("./structure/page.css");

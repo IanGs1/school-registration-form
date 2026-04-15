@@ -38,6 +38,97 @@
           <p>Preencha os dados abaixo para matricular seu filho na escola de educação infantil Estrelas do Amanhã.</p>
         </div>
       </div>
+
+      <form method="post">
+        <fieldset>
+          <legend>Informações da criança</legend>
+
+          <div class="input-wrapper">
+            <label for="child-name">Nome completo</label>
+            <input 
+            type="text"
+            id="child-name"
+            name="child-name"
+            title="Coloque o nome da criança aqui"
+            required
+            >
+
+            <div class="error">
+              <img src="./assets/icons/error-circle.svg" alt="">
+              O nome é necessário!
+            </div>
+          </div>
+
+          <div class="input-wrapper">
+            <label for="child-birthday">Data de nascimento</label>
+            <input 
+            type="date"
+            id="child-birthday"
+            name="child-birthday"
+            title="Insira a data de nascimento da criança"
+            required
+            >
+
+            <div class="error">
+              <img src="./assets/icons/error-circle.svg" alt="">
+              A data de nascimento é necessário!
+            </div>
+          </div>
+
+          <div class="input-wrapper">
+            <label for="child-gender">Sexo</label>
+            <select 
+            id="child-gender"
+            name="child-gender" 
+            required
+            >
+              <option value="male">Masculino</option>
+              <option value="female">Feminino</option>
+            </select>
+
+            <div class="error">
+              <img src="./assets/icons/error-circle.svg" alt="">
+              O sexo é necessário!
+            </div>
+          </div>
+
+          <div class="input-wrapper">
+            <label for="medical-information">Informações médicas</label>
+            <textarea 
+            id="medical-information"
+            name="medical-information"
+            required
+            >
+            </textarea>
+
+            <div class="error">
+              <img src="./assets/icons/error-circle.svg" alt="">
+              As informações médicas são necessárias!
+            </div>
+          </div>
+
+          <div class="input-wrapper file-input">
+            <label for="birth-certificate">Certidão de nascimento</label>
+            <input 
+            type="file"
+            id="birth-certificate"
+            name="birth-certificate"
+            title="Insira a certidão de nascimento da criança"
+            required
+            >
+
+            <div class="instructions-container">
+              <img src="assets/upload-cloud.svg" alt="">
+              <p>Clique aqui para selecionar arquivos</p>
+            </div>
+
+            <div class="error">
+              <img src="./assets/icons/error-circle.svg" alt="">
+              A certidão de nascimento é necessária!
+            </div>
+          </div>
+        </fieldset>
+      </form>
     </main>
   </div>
 </body>

@@ -5,14 +5,33 @@ main {
     display: grid;
     gap: 1.5rem;
 
+    margin-bottom: 3rem;
+
     h1 {
       margin-bottom: .5rem;
+    }
+  }
+
+  & form {
+    display: flex;
+    flex-direction: column;
+    gap: 3rem;
+
+    & fieldset {
+      display: flex;
+      flex-direction: column;
+      gap: 1.25rem;
+    }
+
+    /* It is rendered as part of the Fieldset -> This is why my Flex does not work on this element (HTML Docs - Rendering 10.3.13) */
+    & legend {
+      margin-bottom: 1.25rem;
     }
   }
 }
 
 @media (width >= 870px) {
-  main {
-    justify-items: right;
+  main form fieldset {
+    gap: 1.5rem;
   }
 }

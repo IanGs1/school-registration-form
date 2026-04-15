@@ -1,0 +1,134 @@
+.input-wrapper {
+  display: grid;
+  gap: .25rem;
+
+  & input, select, textarea {
+    width: 100%;
+
+    color: var(--text-primary);
+    font: var(--font-md);
+
+    border: 1px solid var(--stroke-default);
+    border-radius: .5rem;
+    padding: .75rem 1rem;
+
+    &:focus {
+      border: 2px solid var(--stroke-highlight);
+
+      outline: .25rem solid var(--bg-secondary);
+      outline-offset: .1px;
+    }
+
+    &:disabled {
+      background-color: var(--bg-disabled);
+    }
+
+    &:invalid {
+      border: .125rem solid var(--semantic-error);
+    }
+    
+    &:required + .error {
+      display: flex;
+      align-items: center;
+      gap: .25rem;
+
+      color: var(--semantic-error);
+      font: var(--font-sm);
+    }
+
+    &:valid + .error {
+      display: none;
+    }
+
+    &[type="date"] {
+      position: relative;
+    
+      &::before {
+        content: "";
+
+        width: 1.25rem;
+        height: 1.25rem;
+
+        position: absolute;
+        top: 50%;
+        right: 1rem;
+        
+        transform: translateY(-50%);
+
+        background: url("../../assets/icons/calendar.svg") center/contain
+      }
+
+      &::-webkit-calendar-picker-indicator {
+        opacity: 0;
+      }
+    }
+  }
+
+  & select {
+    position: relative;
+
+    background: url("../../assets/icons/arrow-down.svg") no-repeat top 50% right 1rem;
+
+    appearance: none;
+    -webkit-appearance: none;
+    -moz-appearance: none;
+
+    &:focus {
+      background: url("../../assets/icons/arrow-up.svg") no-repeat top 50% right 1rem;
+    }
+  }
+}
+
+.file-input {
+  position: relative;
+
+  & input {
+    position: absolute;
+    inset: 0;
+
+    opacity: 0;
+  }
+
+  & .instructions-container {    
+    display: grid;
+    justify-items: center;
+    align-items: center;
+
+    border-radius: .5rem;
+    padding-block: 1.75rem;
+
+    & p {
+      max-width: 10rem;
+
+      color: #A8A29E;
+      text-align: center;
+    }
+  }
+
+  &:has(input:required) {
+    & .error {
+      display: flex;
+      align-items: center;
+      gap: .25rem;
+
+      margin-top: .25rem;
+
+      color: var(--semantic-error);
+      font: var(--font-sm);
+    }
+
+    & .instructions-container {
+      border: 1px dashed var(--semantic-error);
+    }
+  }
+
+  &:has(input:valid) {
+    & .error {
+      display: none;
+    }
+
+    & .instructions-container {
+      border: 1px dashed var(--stroke-default);
+    }
+  }
+}
