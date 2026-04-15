@@ -1,0 +1,13 @@
+#page {
+  min-height: 100dvh;
+}
+
+@media (width >= 870px) {
+  #page {
+    flex-direction: row-reverse;
+
+    & header {
+      flex: 0 0 50%;
+    }
+  }
+}

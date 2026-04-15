@@ -10,7 +10,8 @@
 }
 
 .even-columns {
-  display: grid;
+  display: flex;
+  flex-direction: column;
 }
 
 .desktop-only {
@@ -27,6 +28,6 @@
   }
 
   .even-columns {
-    grid-auto-flow: column;
+    flex-direction: row;
   }
 }
