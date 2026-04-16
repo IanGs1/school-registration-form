@@ -1,0 +1,44 @@
+.buttons-wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.btn {
+  padding: .75rem 1.5rem;
+  border-radius: .5rem;
+}
+
+.btn-primary {
+  border: none;
+  
+  color: #FFFFFF;
+  background-color: #E43A12;
+
+  &:hover {
+    background-color: #F3541C;
+  }
+}
+
+.btn-secondary {
+  border: 1px solid var(--text-highlight);
+
+  color: var(--text-highlight);
+  background: transparent;
+
+  &:hover {
+    border: 1px solid #E43A12;
+
+    outline: 4px solid var(--bg-secondary);
+    outline-offset: .1px;
+  }
+}
+
+@media (width >= 870px) {
+  .buttons-wrapper {
+    width: 100%;
+
+    flex-direction: row;
+    justify-content: flex-end;
+  }
+}
