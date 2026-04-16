@@ -10,6 +10,11 @@
     grid-template-columns: 1fr 1fr;
 
     & header {
+      max-height: 100dvh;
+
+      position: sticky;
+      top: 0;
+
       order: 1;
     }
 
