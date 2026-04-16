@@ -5,8 +5,7 @@
 
 .options-wrapper {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(0, 0.5fr));
-  justify-items: center;
+  grid-template-columns: repeat(2,1fr);
   gap: 1rem;
 
   & .option {
@@ -23,8 +22,6 @@
     position: relative;
 
     & span {
-      content: "";
-
       width: 1.5rem;
       height: 1.5rem;
 
@@ -43,6 +40,8 @@
       position: absolute;
       inset: 0;
 
+      cursor: pointer;
+
       opacity: 0;
     }
 
@@ -55,11 +54,11 @@
 }
 
 .options-wrapper[data-max="7.5rem"] {
-  grid-template-columns: repeat(2, minmax(0, 0.5fr));
+  grid-template-columns: repeat(2, 1fr);
 }
 
 @media (width >= 870px) {
   .options-wrapper[data-max="7.5rem"] {
-    grid-template-columns: repeat(4, minmax(0, .25fr));
+    grid-template-columns: repeat(4, 1fr);
   }
 }
